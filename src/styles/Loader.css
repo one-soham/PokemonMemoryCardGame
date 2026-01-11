@@ -1,0 +1,10 @@
+#loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#loader > h2 {
+  color: #19468a;
+  text-shadow: 3px 3px #f5b700;
+}
